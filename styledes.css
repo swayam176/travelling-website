@@ -1,0 +1,13 @@
+/* Highlight active page in navbar */
+.navbar ul li a.active {
+  color: #0845de;
+  font-weight: bold;
+}
+
+/* Add background color to body */
+body {
+  background-color: #03c6f6; /* Light blue color, you can change it */
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
